@@ -5,11 +5,11 @@ Swift Package Manager (SwiftPM). It holds only `Package.swift`, the library sour
 to a project downloads well under a megabyte, not the whole repository. Do not edit it: every file is replaced when the mirror is synced
 (`scripts/sync-swift-mirror.sh` in the source repository). Issues and pull requests belong to the source repository.
 
-Latest sync: tag `1.5.1`, source commit `8dbe037f90649a4ba888d120f1a646774df54ee4`. Each tag here has the same files as the same tag of the source repository.
+Latest sync: tag `1.5.2`, source commit `bcb07a6106b1918e654f0f38964a0162d3ed384f`. Each tag here has the same files as the same tag of the source repository.
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/ChenYilong/CYLDeallocBlockExecutor-Swift.git", from: "1.5.1"),
+    .package(url: "https://github.com/ChenYilong/CYLDeallocBlockExecutor-Swift.git", from: "1.5.2"),
 ],
 targets: [
     .target(name: "YourApp", dependencies: [

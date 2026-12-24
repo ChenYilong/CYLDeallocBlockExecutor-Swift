@@ -5,11 +5,11 @@ Swift Package Manager (SwiftPM). It holds `Package.swift`, the library sources i
 to a project downloads well under a megabyte, not the whole repository. Do not edit it: every file is replaced when the mirror is synced
 (`scripts/sync-swift-mirror.sh` in the source repository). Issues and pull requests belong to the source repository.
 
-Latest sync: tag `1.5.3`, source commit `761d4c9ae33735f7f4557969348fdd242c6cdc07`. Each tag here has the same files as the same tag of the source repository.
+Latest sync: tag `1.6.0`, source commit `d5fb1c2e490ee88542aaa3125705b9a452c37b81`. Each tag here has the same files as the same tag of the source repository.
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/ChenYilong/CYLDeallocBlockExecutor-Swift.git", from: "1.5.3"),
+    .package(url: "https://github.com/ChenYilong/CYLDeallocBlockExecutor-Swift.git", from: "1.6.0"),
 ],
 targets: [
     .target(name: "YourApp", dependencies: [
@@ -28,7 +28,7 @@ The skill in `.agents/skills/` of this tag tells your coding agent how to integr
 1. **Install the skill (Claude Code):**
 
    ```sh
-   claude plugin marketplace add ChenYilong/CYLDeallocBlockExecutor-Swift#1.5.3
+   claude plugin marketplace add ChenYilong/CYLDeallocBlockExecutor-Swift#1.6.0
    claude plugin install cyldeallocblockexecutor-skills@cyldeallocblockexecutor
    ```
 
